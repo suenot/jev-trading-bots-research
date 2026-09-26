@@ -1,0 +1,49 @@
+{
+  "source": "/work/results/spykoninho_all_middle_candles.json",
+  "symbols": [
+    "BTC-USDT",
+    "ETH-USDT",
+    "SOL-USDT"
+  ],
+  "input_bars": 5094,
+  "source_time_semantics": "The upstream result times mark next-bar opens, although corresponding equity uses that bar's close.",
+  "checks": [
+    {
+      "cutoff_bars": 800,
+      "compared_equity_points": 400,
+      "trades_through_cutoff": 7,
+      "unchanged_with_future_mutation": true
+    },
+    {
+      "cutoff_bars": 1200,
+      "compared_equity_points": 800,
+      "trades_through_cutoff": 23,
+      "unchanged_with_future_mutation": true
+    },
+    {
+      "cutoff_bars": 2000,
+      "compared_equity_points": 1600,
+      "trades_through_cutoff": 64,
+      "unchanged_with_future_mutation": true
+    },
+    {
+      "cutoff_bars": 3200,
+      "compared_equity_points": 2800,
+      "trades_through_cutoff": 123,
+      "unchanged_with_future_mutation": true
+    },
+    {
+      "cutoff_bars": 4400,
+      "compared_equity_points": 4000,
+      "trades_through_cutoff": 161,
+      "unchanged_with_future_mutation": true
+    },
+    {
+      "cutoff_bars": 5093,
+      "compared_equity_points": 4693,
+      "trades_through_cutoff": 182,
+      "unchanged_with_future_mutation": true
+    }
+  ],
+  "conclusion": "For these inputs and cutoffs, changing or removing later candles did not change earlier fills or equity."
+}

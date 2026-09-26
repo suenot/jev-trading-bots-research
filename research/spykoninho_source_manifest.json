@@ -1,0 +1,21 @@
+{
+  "source_commit": "8d36bd257eec204fe6749b277a49e903b368b594",
+  "sha256": {
+    "src/backtest-cli.ts": "ea37a5098ea661fd6cdf5ca77d3494cb43c242709b8605f5725f3671fd28ec24",
+    "src/backtest.ts": "b571301f1cbf4a58d59ceac695f653beccf8fe3fbe51455ac1235713939f2cda",
+    "src/bot.ts": "c3ce57114340ae696037a33a39ee3a3bb543dba40e4eae42a393a1402cf6f6f6",
+    "src/brain.ts": "db6a6e71cdb76a93292c27eccf1a5f591f984c719ae8bf0dc173fa204a1d3454",
+    "src/broker.ts": "1d81ff8d51106708c14c1542f9ee88a26e741a90898043146031b40f11d465c1",
+    "src/config.ts": "fe69fd47e370382e6d3d9f13f126636d0292b85205d516d20afbfc5e89ec968a",
+    "src/event-study.ts": "a1765825cfc510e3746b828859c8a22ecf810e509e3d38aee8f12093e3dc275d",
+    "src/events.ts": "44c68ab809830d98cdbba7d8557cc635bc5e5dfdde48a1cc241019fdce72fdc5",
+    "src/history.ts": "c504c68023d1dd6737826897e66a673d2c0a79b7c064aa3957a5e3c3f910cacf",
+    "src/index.ts": "07fad6dd3f5c4f94563a095b27cbca77c4ddcd695abe16475622dd5e537cab06",
+    "src/market.ts": "5d914af716eb9ad6a06d4669cde2dac362355d8d3fcdf7efa150748059ecd150",
+    "src/news.ts": "e723b276af649d68f94c5b7a9a6efed48babf41604d66f8ce2f4bf923247034e",
+    "src/pool.ts": "024d274f53623290b085d211cac253d3216512cb2835c670a39a5c8836d12595",
+    "src/portfolio.ts": "d4767c7aae0a91f12245d94c88b3c2f2ff253e65d53b4f1c6801d3160c7478fb",
+    "src/server.ts": "5cf7a1a80dfdd7a37847f65d82d6478835e6cdb8bcfdaadfb56df4c1372580fb",
+    "src/strategy.ts": "b643cd571d7d22c31d2ebbdfcc4e2215b971dd10069fdb6348c70504d0c3674d"
+  }
+}

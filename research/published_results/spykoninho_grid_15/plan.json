@@ -1,0 +1,255 @@
+{
+  "source_commit": "8d36bd257eec204fe6749b277a49e903b368b594",
+  "universe": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "BNB",
+    "XRP",
+    "ADA",
+    "DOGE",
+    "AVAX",
+    "LINK",
+    "LTC",
+    "DOT",
+    "ATOM",
+    "TRX",
+    "BCH",
+    "UNI"
+  ],
+  "period": [
+    "2023-02-01T00:00:00Z",
+    "2026-03-01T00:00:00Z"
+  ],
+  "minimum_bars": 800,
+  "segmentation": "Real missing minutes truncate to complete UTC 4h bars; capital resets at every data gap.",
+  "modes": {
+    "base": "0.05% fee and 4 bps slippage per side, next 4h open",
+    "stress": "0.1% fee and 10 bps slippage per side, next 4h open",
+    "delay_1m": "Base costs, execution at the open one minute after the 4h boundary"
+  },
+  "cases": [
+    {
+      "name": "btc_1",
+      "bases": [
+        "BTC"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2023-07-29T00:00:00Z",
+      "bars": 1068
+    },
+    {
+      "name": "btc_2",
+      "bases": [
+        "BTC"
+      ],
+      "start": "2023-08-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 5658
+    },
+    {
+      "name": "eth_1",
+      "bases": [
+        "ETH"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2025-11-27T00:00:00Z",
+      "bars": 6180
+    },
+    {
+      "name": "sol_1",
+      "bases": [
+        "SOL"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6744
+    },
+    {
+      "name": "bnb_1",
+      "bases": [
+        "BNB"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6744
+    },
+    {
+      "name": "xrp_1",
+      "bases": [
+        "XRP"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2024-11-30T04:00:00Z",
+      "bars": 4009
+    },
+    {
+      "name": "xrp_2",
+      "bases": [
+        "XRP"
+      ],
+      "start": "2024-12-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 2730
+    },
+    {
+      "name": "ada_1",
+      "bases": [
+        "ADA"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2023-07-22T20:00:00Z",
+      "bars": 1031
+    },
+    {
+      "name": "ada_2",
+      "bases": [
+        "ADA"
+      ],
+      "start": "2023-08-01T00:00:00Z",
+      "end": "2025-06-27T00:00:00Z",
+      "bars": 4176
+    },
+    {
+      "name": "ada_3",
+      "bases": [
+        "ADA"
+      ],
+      "start": "2025-07-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 1458
+    },
+    {
+      "name": "doge_1",
+      "bases": [
+        "DOGE"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2024-12-29T00:00:00Z",
+      "bars": 4182
+    },
+    {
+      "name": "doge_2",
+      "bases": [
+        "DOGE"
+      ],
+      "start": "2025-01-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 2544
+    },
+    {
+      "name": "avax_1",
+      "bases": [
+        "AVAX"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2023-12-28T00:00:00Z",
+      "bars": 1980
+    },
+    {
+      "name": "avax_2",
+      "bases": [
+        "AVAX"
+      ],
+      "start": "2024-01-01T00:00:00Z",
+      "end": "2025-05-23T20:00:00Z",
+      "bars": 3053
+    },
+    {
+      "name": "avax_3",
+      "bases": [
+        "AVAX"
+      ],
+      "start": "2025-06-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 1638
+    },
+    {
+      "name": "link_1",
+      "bases": [
+        "LINK"
+      ],
+      "start": "2023-03-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6576
+    },
+    {
+      "name": "ltc_1",
+      "bases": [
+        "LTC"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2024-04-23T20:00:00Z",
+      "bars": 2687
+    },
+    {
+      "name": "ltc_2",
+      "bases": [
+        "LTC"
+      ],
+      "start": "2024-05-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 4014
+    },
+    {
+      "name": "dot_1",
+      "bases": [
+        "DOT"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6744
+    },
+    {
+      "name": "atom_1",
+      "bases": [
+        "ATOM"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2025-08-29T00:00:00Z",
+      "bars": 5640
+    },
+    {
+      "name": "trx_1",
+      "bases": [
+        "TRX"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6744
+    },
+    {
+      "name": "bch_1",
+      "bases": [
+        "BCH"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6744
+    },
+    {
+      "name": "uni_1",
+      "bases": [
+        "UNI"
+      ],
+      "start": "2023-02-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6744
+    },
+    {
+      "name": "basket_7",
+      "bases": [
+        "SOL",
+        "BNB",
+        "LINK",
+        "DOT",
+        "TRX",
+        "BCH",
+        "UNI"
+      ],
+      "start": "2023-03-01T00:00:00Z",
+      "end": "2026-03-01T00:00:00Z",
+      "bars": 6576
+    }
+  ]
+}

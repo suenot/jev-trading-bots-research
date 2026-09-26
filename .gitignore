@@ -1,0 +1,10 @@
+/lists/
+/projects/
+/results/
+/secrets/
+/.venv/
+__pycache__/
+*.pyc
+*.parquet
+node_modules/
+.DS_Store

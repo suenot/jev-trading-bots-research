@@ -1,0 +1,81 @@
+{
+  "project": "Waxmell114514/jev-trade",
+  "source_commit": "daec9777deb407eca10f45c8e62e596ad1ef3c71",
+  "note": "Independent two-hour L2 windows; position and capital reset in each window. Summed P&L is diagnostic, not a continuous tradable equity curve.",
+  "windows": [
+    {
+      "start": "2026-06-30T00:15:00+00:00",
+      "end": "2026-06-30T02:15:00+00:00",
+      "rows": 120,
+      "metrics": {
+        "net_pnl": 0.6656949901668621,
+        "gross_pnl": 2.78447700361869,
+        "fees": 2.118782013451828,
+        "turnover": 21187.820134518282,
+        "fills": 6,
+        "decisions": 7,
+        "expired": 0,
+        "errors": 0,
+        "input_tokens": 7715,
+        "cost_usd": 0.00032403000000000005
+      },
+      "api_retries": 0
+    },
+    {
+      "start": "2026-06-30T10:15:00+00:00",
+      "end": "2026-06-30T12:15:00+00:00",
+      "rows": 120,
+      "metrics": {
+        "net_pnl": 1.9451050514331338,
+        "gross_pnl": 2.368235971976114,
+        "fees": 0.4231309205429803,
+        "turnover": 4231.309205429803,
+        "fills": 2,
+        "decisions": 7,
+        "expired": 0,
+        "errors": 0,
+        "input_tokens": 7717,
+        "cost_usd": 0.000324114
+      },
+      "api_retries": 0
+    },
+    {
+      "start": "2026-06-30T16:15:00+00:00",
+      "end": "2026-06-30T18:15:00+00:00",
+      "rows": 120,
+      "metrics": {
+        "net_pnl": 1.298403020128844,
+        "gross_pnl": 1.5393807070150847,
+        "fees": 0.24097768688624083,
+        "turnover": 2409.7768688624083,
+        "fills": 2,
+        "decisions": 7,
+        "expired": 0,
+        "errors": 0,
+        "input_tokens": 7704,
+        "cost_usd": 0.00032356800000000004
+      },
+      "api_retries": 0
+    }
+  ],
+  "totals": {
+    "net_pnl": 3.9092030617288396,
+    "gross_pnl": 6.6920936826098885,
+    "fees": 2.7828906208810493,
+    "turnover": 27828.906208810495,
+    "fills": 10,
+    "decisions": 21,
+    "expired": 0,
+    "errors": 0,
+    "input_tokens": 23136,
+    "cost_usd": 0.0009717120000000001
+  },
+  "baselines_net_pnl": {
+    "flat": 0.0,
+    "buy_and_hold": -49.80309645513583,
+    "momentum": 14.32725873992145,
+    "mean_reversion": -26.588347907098843,
+    "imbalance": -33.3120604790828,
+    "random": -39.92200863252971
+  }
+}

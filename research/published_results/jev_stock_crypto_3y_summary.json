@@ -1,0 +1,78 @@
+{
+  "project": "sosopop/jev_stock",
+  "source_commit": "81fa919795084ba942632d35c9986a1ece7162f9",
+  "first_as_of": "2023-03-02",
+  "last_as_of": "2026-02-27",
+  "coverage": {
+    "history_start": "2023-02-01T00:00:00+00:00",
+    "first_as_of": "2023-03-02",
+    "last_as_of": "2026-02-27",
+    "threshold_pct": 1.0,
+    "allow_gaps": true,
+    "requested_as_of_days": 1094,
+    "skipped_as_of_days": 67
+  },
+  "jev": {
+    "n": 1027,
+    "accuracy": 0.3592989289191821,
+    "brier": 0.7923607594936709,
+    "actual_counts": {
+      "flat": 442,
+      "up": 307,
+      "down": 278
+    }
+  },
+  "models": [
+    "jev-1.13.0"
+  ],
+  "online_frequency_baseline": {
+    "method": "Before each prediction, choose the most frequent class observed in earlier evaluated days; Laplace-smoothed past frequencies for Brier. Starts uniform.",
+    "accuracy": 0.4255111976630964,
+    "brier": 0.6558993215823461
+  },
+  "uniform_brier": 0.6666666666666666,
+  "by_year": {
+    "2023": {
+      "n": 272,
+      "accuracy": 0.40441176470588236,
+      "brier": 0.7762029411764706,
+      "actual_counts": {
+        "flat": 134,
+        "up": 79,
+        "down": 59
+      }
+    },
+    "2024": {
+      "n": 366,
+      "accuracy": 0.2978142076502732,
+      "brier": 0.8626076502732241,
+      "actual_counts": {
+        "flat": 138,
+        "up": 123,
+        "down": 105
+      }
+    },
+    "2025": {
+      "n": 331,
+      "accuracy": 0.39274924471299094,
+      "brier": 0.7463649546827794,
+      "actual_counts": {
+        "flat": 148,
+        "up": 90,
+        "down": 93
+      }
+    },
+    "2026": {
+      "n": 58,
+      "accuracy": 0.3448275862068966,
+      "brier": 0.6873465517241379,
+      "actual_counts": {
+        "flat": 22,
+        "up": 15,
+        "down": 21
+      }
+    }
+  },
+  "input_tokens": 11610634,
+  "estimated_cost_usd": 0.487646628
+}
